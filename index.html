@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Воскресенье — кофейня и пекарня на Покровке</title>
+  <meta name="description" content="Спешелти-кофейня и пекарня «Воскресенье» на Покровке: своя обжарка, выпечка на закваске, завтраки весь день. Бронирование столов онлайн.">
+  <meta name="theme-color" content="#F7F0E4">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Воскресенье — кофе, который никуда не спешит">
+  <meta property="og:description" content="Кофейня и пекарня на Покровке. Своя обжарка, выпечка на закваске и окна, в которых утро длится дольше.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <meta property="og:locale" content="ru_RU">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231A1411'/%3E%3Ccircle cx='12' cy='12' r='2.4' fill='%23C79B64'/%3E%3Cg stroke='%23C79B64' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M12 5.5v2M12 16.5v2M5.5 12h2M16.5 12h2M7.4 7.4l1.4 1.4M15.2 15.2l1.4 1.4M16.6 7.4l-1.4 1.4M8.8 15.2l-1.4 1.4'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2.4" fill="currentColor"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round">
+        <path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.9 1.9M17 17l1.9 1.9M18.9 5.1L17 7M7 17l-1.9 1.9"/>
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="header">
+    <div class="shell header__inner">
+      <a class="brand" href="#top" aria-label="Воскресенье — на главную">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-sun"/></svg>
+        <span class="brand__name">Воскресенье</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#roast">Обжарка</a>
+        <a href="#guests">Гости</a>
+        <a href="#visit">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary header__cta" href="#visit">Забронировать</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#roast">Обжарка</a>
+      <a href="#guests">Гости</a>
+      <a href="#visit">Контакты</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>Покровка, 17 · ежедневно</p>
+      <a class="btn btn--primary" href="#visit">Забронировать стол</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="shell hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Покровка, 17 · кофейня и пекарня с&nbsp;2016&nbsp;года</p>
+          <h1 class="hero__title">Воскресенье</h1>
+          <p class="hero__lede">Кофе, который никуда не спешит.</p>
+          <p class="hero__text">Обжариваем зерно сами, печём на закваске и верим, что утро может длиться весь день. Заходите за фильтром по дороге или оставайтесь до вечера.</p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#visit">
+              Забронировать стол
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#menu">Смотреть меню</a>
+          </div>
+
+          <div class="hero__meta">
+            <p class="rating">
+              <span class="rating__stars" aria-hidden="true">★★★★★</span>
+              <span class="rating__value">4,9</span>
+              <span class="rating__label">340 отзывов на Яндекс Картах</span>
+            </p>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <p class="status" id="status-hero">
+              <span class="status__dot" aria-hidden="true"></span>
+              <span class="status__text">Открыто до 21:00</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <figure class="hero__figure">
+            <img src="assets/hero.jpg" alt="Зал кофейни «Воскресенье»: арочные окна, зелёный бархатный диван и деревянные столы" width="1024" height="683" fetchpriority="high">
+          </figure>
+          <div class="hero__stamp" aria-hidden="true">
+            <svg class="icon icon--lg"><use href="#i-sun"/></svg>
+            <span>Своя обжарка · est. 2016</span>
+          </div>
+          <div class="hero__note">
+            <svg class="icon icon--gold" aria-hidden="true"><use href="#i-sun"/></svg>
+            <p>
+              <strong>Свежая обжарка</strong>
+              <span>Каждую среду, 12 кг</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="shell about__grid">
+        <div class="about__media" data-reveal>
+          <figure class="about__main">
+            <img src="assets/barista.jpg" alt="Бариста готовит капучино с латте-артом у эспрессо-машины" width="960" height="1200" loading="lazy">
+          </figure>
+          <figure class="about__inset">
+            <img src="assets/cup.jpg" alt="Капучино в керамической чашке с рисунком в виде розетты" width="960" height="640" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow" data-reveal>О нас</p>
+          <h2 class="section__title" data-reveal>Место, где утро <br>не заканчивается</h2>
+          <p data-reveal>Мы открылись в 2016-м с двумя столами и одной кофемолкой. Сегодня у нас своя обжарка, пекарня и зал с окнами в зелень — но принцип тот же: не спешить и делать честно.</p>
+          <p data-reveal>Кофе приезжает напрямую с ферм, хлеб и круассаны выходят из печи каждые два часа, а бариста помнит, что вы пили в прошлый вторник.</p>
+
+          <dl class="stats" data-reveal>
+            <div class="stat">
+              <dt>9&nbsp;лет</dt>
+              <dd>на Покровке</dd>
+            </div>
+            <div class="stat">
+              <dt>3&nbsp;сорта</dt>
+              <dd>в ротации на обжарке</dd>
+            </div>
+            <div class="stat">
+              <dt>72&nbsp;000</dt>
+              <dd>чашек в год</dd>
+            </div>
+            <div class="stat">
+              <dt>4,9</dt>
+              <dd>средняя оценка гостей</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu">
+      <div class="shell">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal>Меню</p>
+            <h2 class="section__title" data-reveal>Простое и короткое</h2>
+          </div>
+          <p class="section__note" data-reveal>Готовим из сезонных продуктов. Если чего-то нет — значит, ещё не привезли.</p>
+        </div>
+
+        <div class="tabs" data-reveal>
+          <div class="tablist" role="tablist" aria-label="Разделы меню">
+            <button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" tabindex="0" data-key="coffee">Кофе</button>
+            <button class="tab" role="tab" id="tab-pastry" aria-controls="panel-pastry" aria-selected="false" tabindex="-1" data-key="pastry">Выпечка</button>
+            <button class="tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="false" tabindex="-1" data-key="breakfast">Завтраки</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee" tabindex="0">
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-item__name">Эспрессо</span><span class="menu-item__price">190&nbsp;₽</span><span class="menu-item__desc">Бразилия + Эфиопия: шоколад и красный апельсин</span></li>
+              <li class="menu-item"><span class="menu-item__name">Капучино</span><span class="menu-item__price">310&nbsp;₽</span><span class="menu-item__desc">Двойной эспрессо, плотное молоко</span></li>
+              <li class="menu-item"><span class="menu-item__name">Флэт уайт</span><span class="menu-item__price">320&nbsp;₽</span><span class="menu-item__desc">Меньше молока, больше тела</span></li>
+              <li class="menu-item"><span class="menu-item__name">Фильтр V60</span><span class="menu-item__price">350&nbsp;₽</span><span class="menu-item__desc">Колумбия Уила, ежедневная альтернатива</span></li>
+              <li class="menu-item"><span class="menu-item__name">Колд брю</span><span class="menu-item__price">320&nbsp;₽</span><span class="menu-item__desc">18 часов холодной экстракции</span></li>
+              <li class="menu-item"><span class="menu-item__name">Матча-латте</span><span class="menu-item__price">360&nbsp;₽</span><span class="menu-item__desc">Церемониальная матча, миндальное молоко</span></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-pastry" aria-labelledby="tab-pastry" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-item__name">Круассан классический</span><span class="menu-item__price">220&nbsp;₽</span><span class="menu-item__desc">36 слоёв, французское масло</span></li>
+              <li class="menu-item"><span class="menu-item__name">Круассан с миндалём</span><span class="menu-item__price">280&nbsp;₽</span><span class="menu-item__desc">Франжипан и миндальные лепестки</span></li>
+              <li class="menu-item"><span class="menu-item__name">Синнабон</span><span class="menu-item__price">290&nbsp;₽</span><span class="menu-item__desc">Корица, кардамон, сливочная глазурь</span></li>
+              <li class="menu-item"><span class="menu-item__name">Тарт с грушей</span><span class="menu-item__price">380&nbsp;₽</span><span class="menu-item__desc">Песочное тесто, груша, тимьян</span></li>
+              <li class="menu-item"><span class="menu-item__name">Банановый хлеб</span><span class="menu-item__price">240&nbsp;₽</span><span class="menu-item__desc">С грецким орехом, подогреваем</span></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-item__name">Скрэмбл на бриоши</span><span class="menu-item__price">490&nbsp;₽</span><span class="menu-item__desc">Три яйца, сливочное масло, зелёный лук</span></li>
+              <li class="menu-item"><span class="menu-item__name">Сырники с малиной</span><span class="menu-item__price">450&nbsp;₽</span><span class="menu-item__desc">Из фермерского творога, со сметаной</span></li>
+              <li class="menu-item"><span class="menu-item__name">Авокадо-тост</span><span class="menu-item__price">520&nbsp;₽</span><span class="menu-item__desc">Ржаной хлеб, яйцо пашот, семена</span></li>
+              <li class="menu-item"><span class="menu-item__name">Гранола с йогуртом</span><span class="menu-item__price">390&nbsp;₽</span><span class="menu-item__desc">Домашняя гранола, сезонные фрукты</span></li>
+              <li class="menu-item"><span class="menu-item__name">Овсянка на кокосовом</span><span class="menu-item__price">340&nbsp;₽</span><span class="menu-item__desc">Карамелизованная груша, миндаль</span></li>
+            </ul>
+          </div>
+
+          <p class="menu__foot">Зерно на вынос — 1&nbsp;200&nbsp;₽ за 250&nbsp;г. Молоко на выбор: коровье, овсяное, миндальное.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="roast section" id="roast">
+      <div class="shell roast__grid">
+        <div class="roast__content">
+          <p class="eyebrow eyebrow--light" data-reveal>Обжарка</p>
+          <h2 class="section__title" data-reveal>Жарим сами, <br>каждую среду</h2>
+          <p class="roast__text" data-reveal>Ростер на 12&nbsp;кг, зерно напрямую с ферм. Мы знаем, кто вырастил эти ягоды, — и обжариваем так, чтобы в чашке остался характер места.</p>
+
+          <ul class="beans">
+            <li class="bean" data-reveal>
+              <div>
+                <h3>Эфиопия Гуджи</h3>
+                <p class="bean__meta">Мытая обработка · фильтр</p>
+              </div>
+              <p class="bean__notes">Жасмин, персик, чёрный чай</p>
+              <p class="bean__price">1&nbsp;400&nbsp;₽ <span>/ 250&nbsp;г</span></p>
+            </li>
+            <li class="bean" data-reveal>
+              <div>
+                <h3>Колумбия Уила</h3>
+                <p class="bean__meta">Мытая обработка · эспрессо</p>
+              </div>
+              <p class="bean__notes">Красное яблоко, карамель, какао</p>
+              <p class="bean__price">1&nbsp;200&nbsp;₽ <span>/ 250&nbsp;г</span></p>
+            </li>
+            <li class="bean" data-reveal>
+              <div>
+                <h3>Бразилия Серрадо</h3>
+                <p class="bean__meta">Натуральная обработка · бленд</p>
+              </div>
+              <p class="bean__notes">Молочный шоколад, орех, тростниковый сахар</p>
+              <p class="bean__price">1&nbsp;100&nbsp;₽ <span>/ 250&nbsp;г</span></p>
+            </li>
+          </ul>
+
+          <p class="roast__note" data-reveal>Дегустация нового зерна — по средам в 18:00, бесплатно.</p>
+        </div>
+
+        <figure class="roast__media" data-reveal>
+          <img src="assets/cherries.jpg" alt="Рука держит спелую кофейную ягоду над мешком с урожаем" width="960" height="1435" loading="lazy">
+          <figcaption>Урожай на станции обработки, Гуджи, Эфиопия</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="shell">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal>Атмосфера</p>
+            <h2 class="section__title" data-reveal>Тихо, светло, <br>пахнет тестом</h2>
+          </div>
+          <p class="section__note" data-reveal>Розетки у каждого стола, громкая музыка — никогда.</p>
+        </div>
+      </div>
+
+      <div class="shell">
+        <div class="gallery__grid">
+          <figure class="gallery__item" data-reveal>
+            <img src="assets/counter.jpg" alt="Барная стойка кофейни под тёплыми лампами, на стене — меню на доске" width="630" height="640" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="assets/cinnamon.jpg" alt="Синнабоны с корицей на керамической тарелке" width="960" height="640" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="assets/barista.jpg" alt="Бариста наливает молоко в чашку с эспрессо" width="960" height="1200" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="assets/pastry.jpg" alt="Свежая выпечка на столе у окна" width="960" height="640" loading="lazy">
+          </figure>
+          <figure class="gallery__item" data-reveal>
+            <img src="assets/cherries.jpg" alt="Кофейные ягоды в руках сборщика" width="960" height="1435" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="guests">
+      <div class="shell">
+        <div class="reviews__head">
+          <div>
+            <p class="eyebrow" data-reveal>Гости</p>
+            <h2 class="section__title" data-reveal>Что говорят</h2>
+          </div>
+          <p class="reviews__score" data-reveal>
+            <span class="reviews__value">4,9</span>
+            <span class="reviews__of">из 5 · Яндекс Карты</span>
+          </p>
+        </div>
+
+        <ul class="review-list">
+          <li class="review" data-reveal>
+            <blockquote>
+              <p>«Лучший флэт уайт в Москве. Прихожу каждое утро уже третий год — и ни разу не было промаха».</p>
+            </blockquote>
+            <p class="review__author">Анна К. <span>гостья с 2022 года</span></p>
+          </li>
+          <li class="review" data-reveal>
+            <blockquote>
+              <p>«Синнабоны заканчиваются к полудню — приходите раньше. Место, где хочется остаться на весь день».</p>
+            </blockquote>
+            <p class="review__author">Дмитрий Л. <span>Яндекс Карты</span></p>
+          </li>
+          <li class="review" data-reveal>
+            <blockquote>
+              <p>«Тихий зал, розетки, идеальный свет. Здесь я дописал половину книги».</p>
+            </blockquote>
+            <p class="review__author">Марина С. <span>гостья</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="shell visit__grid">
+        <div class="visit__info">
+          <p class="eyebrow" data-reveal>Как нас найти</p>
+          <h2 class="section__title" data-reveal>Заходите <br>на огонёк</h2>
+
+          <p class="status status--lg" id="status-visit" data-reveal>
+            <span class="status__dot" aria-hidden="true"></span>
+            <span class="status__text">Открыто до 21:00</span>
+          </p>
+
+          <dl class="info-list" data-reveal>
+            <div>
+              <dt>Адрес</dt>
+              <dd>Москва, ул. Покровка, 17<br><span>Китай-город / Чистые пруды · 7 минут пешком</span><br><a class="map-link" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%2C%2017" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a></dd>
+            </div>
+            <div>
+              <dt>Часы</dt>
+              <dd>Пн–Пт — 8:00–21:00<br>Сб–Вс — 9:00–22:00</dd>
+            </div>
+            <div>
+              <dt>Связь</dt>
+              <dd>
+                <a href="tel:+74951201708">+7 495 120-17-08</a><br>
+                <a href="mailto:hello@voskresenye.coffee">hello@voskresenye.coffee</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Соцсети</dt>
+              <dd>
+                <a href="https://t.me/voskresenye_coffee" target="_blank" rel="noopener noreferrer">Telegram</a> ·
+                <a href="https://instagram.com/voskresenye.coffee" target="_blank" rel="noopener noreferrer">Instagram</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="booking" data-reveal>
+          <h3 class="booking__title">Забронировать стол</h3>
+          <p class="booking__note">Оставьте номер — подтвердим бронь в течение 15&nbsp;минут.</p>
+
+          <form class="booking__form" id="booking-form" novalidate>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться…" aria-describedby="err-name" required>
+              <p class="field__error" id="err-name" hidden>Укажите имя — хотя бы 2 символа.</p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 999 000-00-00" aria-describedby="err-phone" required>
+              <p class="field__error" id="err-phone" hidden>Введите номер из 10–11 цифр.</p>
+            </div>
+
+            <div class="field">
+              <label for="date">Дата</label>
+              <input id="date" name="date" type="date" aria-describedby="err-date" required>
+              <p class="field__error" id="err-date" hidden>Выберите сегодняшнюю или будущую дату.</p>
+            </div>
+
+            <div class="field">
+              <label for="guests-count">Гостей</label>
+              <select id="guests-count" name="guests" aria-describedby="err-guests" required>
+                <option value="">Сколько вас…</option>
+                <option value="1-2">1–2</option>
+                <option value="3-4">3–4</option>
+                <option value="5-6">5–6</option>
+                <option value="7+">Больше шести</option>
+              </select>
+              <p class="field__error" id="err-guests" hidden>Выберите количество гостей.</p>
+            </div>
+
+            <div class="field field--wide">
+              <label for="wishes">Пожелания <span class="field__hint">— необязательно</span></label>
+              <textarea id="wishes" name="wishes" rows="3" placeholder="Стол у окна, детский стул, день рождения…"></textarea>
+            </div>
+
+            <div class="field field--wide">
+              <label class="check">
+                <input id="consent" name="consent" type="checkbox" aria-describedby="err-consent" required>
+                <span>Согласен на обработку персональных данных</span>
+              </label>
+              <p class="field__error" id="err-consent" hidden>Без согласия мы не сможем принять заявку.</p>
+            </div>
+
+            <div class="field--wide">
+              <button class="btn btn--primary btn--block" type="submit" id="booking-submit">Отправить заявку</button>
+            </div>
+
+            <p class="booking__status" role="status" aria-live="polite" id="booking-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="#top" aria-label="Воскресенье — наверх">
+            <svg class="brand__mark" aria-hidden="true"><use href="#i-sun"/></svg>
+            <span class="brand__name">Воскресенье</span>
+          </a>
+          <p>Кофе, который никуда не спешит.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#menu">Меню</a>
+          <a href="#roast">Обжарка</a>
+          <a href="#about">О нас</a>
+          <a href="#guests">Гости</a>
+          <a href="#visit">Контакты</a>
+        </nav>
+
+        <address class="footer__contact">
+          <p>Москва, ул. Покровка, 17</p>
+          <p><a href="tel:+74951201708">+7 495 120-17-08</a></p>
+          <p><a href="mailto:hello@voskresenye.coffee">hello@voskresenye.coffee</a></p>
+        </address>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Кофейня «Воскресенье»</p>
+        <p class="footer__credits">Фото: StockSnap, Rawpixel · CC0</p>
+        <a class="footer__up" href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
