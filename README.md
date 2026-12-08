@@ -10,9 +10,9 @@
 - **Сайт:** https://coffee-landing-snowy.vercel.app
 - **Репозиторий:** https://github.com/kostyacrazy500-code/coffee-landing
 
-Деплой — на Vercel (статический проект, без сборки). Автодеплой по push включается
-после привязки GitHub к аккаунту Vercel (Login Connection) и подключения репозитория
-к проекту. Пока обновления выкатываются командой `vercel deploy --prod`.
+Деплой — на Vercel (статический проект, без сборки). Автодеплой настроен через
+GitHub Actions: каждый push в `main` запускает workflow `.github/workflows/deploy.yml`
+и выкатывает прод-версию. Ручной деплой — `vercel deploy --prod`.
 
 ## Как открыть
 
