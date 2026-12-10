@@ -24,5 +24,24 @@ jobs:
         with:
           node-version: 22
 
+      - name: Check Vercel token
+        id: token
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          if npx --yes vercel@latest whoami --token "$VERCEL_TOKEN" >/dev/null 2>&1; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=Vercel token is not valid::Деплой на Vercel пропущен: секрет VERCEL_TOKEN недействителен. Создайте classic token на https://vercel.com/account/tokens и обновите секрет. Сайт при этом жив и обновляется через GitHub Pages."
+          fi
+
       - name: Deploy to production
-        run: npx --yes vercel@latest deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
+        if: steps.token.outputs.ok == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
+
+      - name: Deploy skipped
+        if: steps.token.outputs.ok != 'true'
+        run: echo "Vercel deploy skipped — token invalid. GitHub Pages workflow still publishes the site."

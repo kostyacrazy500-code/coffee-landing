@@ -7,12 +7,19 @@
 
 ## Живая версия
 
-- **Сайт:** https://coffee-landing-snowy.vercel.app
+- **Основной сайт (Vercel):** https://coffee-landing-snowy.vercel.app
+- **Зеркало (GitHub Pages):** https://kostyacrazy500-code.github.io/coffee-landing/
 - **Репозиторий:** https://github.com/kostyacrazy500-code/coffee-landing
 
-Деплой — на Vercel (статический проект, без сборки). Автодеплой настроен через
-GitHub Actions: каждый push в `main` запускает workflow `.github/workflows/deploy.yml`
-и выкатывает прод-версию. Ручной деплой — `vercel deploy --prod`.
+Сайт статический, сборки нет. Публикация идёт двумя независимыми путями на каждый push в `main`:
+
+| Workflow | Куда | Авторизация | Срок жизни |
+|---|---|---|---|
+| `.github/workflows/deploy.yml` | Vercel (прод) | `VERCEL_TOKEN` (classic) | без ограничения, пока токен не отозван |
+| `.github/workflows/pages.yml` | GitHub Pages | встроенный `GITHUB_TOKEN` | бессрочно |
+
+Если `VERCEL_TOKEN` истёк или отозван, workflow Vercel пропускает деплой с предупреждением,
+а GitHub Pages продолжает публиковать сайт. Ручной деплой — `vercel deploy --prod`.
 
 ## Как открыть
 
